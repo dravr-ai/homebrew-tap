@@ -4,22 +4,22 @@
 class Embacle < Formula
   desc "LLM runner that wraps AI CLI tools as a unified OpenAI-compatible API + MCP server"
   homepage "https://github.com/dravr-ai/dravr-embacle"
-  version "0.48.2"
+  version "0.48.3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/dravr-ai/dravr-embacle/releases/download/v#{version}/embacle-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "9739df1fe09a7d0cc92e037106446ec1e8573e3ac8c622bff2bbdd3f962fa308"
+      sha256 "7228d7f671c3a33e46158dd5e83decb4eb30207b842699855b46bf1c426a732d"
     else
       url "https://github.com/dravr-ai/dravr-embacle/releases/download/v#{version}/embacle-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "d9317273d6221dae1d1afdf2ed57768318ce258caf68e7bfa4f8b027b82eb258"
+      sha256 "4977047c00b8b1bea602cb2528f62ffa5854f249a24c5f7b420bea1b7d0b3dee"
     end
   end
 
   on_linux do
     url "https://github.com/dravr-ai/dravr-embacle/releases/download/v#{version}/embacle-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "7cc2a3fd7376c935e1f73e47536daa48b6175620592cce0f56aa92e4234f9524"
+    sha256 "8a87317d6444b793953e9defbf9f4ab7d55335b6b1fa2bc1030e4db18e1065b7"
   end
 
   def install

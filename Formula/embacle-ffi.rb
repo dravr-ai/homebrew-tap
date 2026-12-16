@@ -4,8 +4,8 @@
 class EmbacleFfi < Formula
   desc "C FFI static library for embacle LLM runners (Swift/C integration)"
   homepage "https://github.com/dravr-ai/dravr-embacle"
-  url "https://github.com/dravr-ai/dravr-embacle/archive/refs/tags/v0.49.2.tar.gz"
-  sha256 "7cd1807c458b99d57e705428408e59538694daae61ffca8c5793dbc75331827d"
+  url "https://github.com/dravr-ai/dravr-embacle/archive/refs/tags/v0.50.0.tar.gz"
+  sha256 "764afe835c533fa02e006395d63a01539e17d2e1d8a3244b18c9452127672dda"
   license "Apache-2.0"
 
   depends_on "rust" => :build
